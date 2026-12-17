@@ -1,0 +1,18 @@
+[package]
+name = "ara1095"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1095 Urban Agriculture Monitor - local garden-bed indicators and alerts, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1095"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1095"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
